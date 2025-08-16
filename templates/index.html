@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mariya Biju - Portfolio">
+    <meta name="author" content="Mariya Biju">
+
+    <title> Mariya Biju - Portfolio</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <!--[if lt IE 9]> <script src="{{ url_for('static', filename='js/html5shiv.js') }}"></script> <![endif]-->
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/mariya.jpg') }}" alt="Mariya Biju">
+            <span class="title"> Mariya Biju</span>
+            <span class="tagline">Data Analyst with AI Expertise</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#technical-skills">Technical Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#awards">Awards</a></li>
+                </ul>
+            </div><!--/.nav-collapse -->
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+
+    <div class="container">
+
+        <div class="row topspace">
+            <div class="col-sm-8 col-sm-offset-2">
+
+                <section id="about" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">About Me</h1>
+                    </header>
+                    <div class="entry-content">
+                        <p>I’m a Data Analyst with AI expertise based in Toronto, ON, with hands-on experience turning data into insights and building practical AI features. I’m comfortable in Python, SQL and HTML, and I work with ML frameworks like TensorFlow, PyTorch, Keras and Scikit-learn. I’ve contributed to end-to-end projects (from data ingestion to model-driven apps) and I’m currently pursuing a Post-Graduate Certificate in Artificial Intelligence Analysis, Design & Implementation at Durham College.</p>
+                    </div>
+                </section><!-- #about -->
+
+                <section id="technical-skills" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Technical Skills</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul class="technical-skills-list">
+                            <li><strong>Programming:</strong> Python, SQL, HTML</li>
+                            <li><strong>AI/ML:</strong> TensorFlow, PyTorch, Keras, Scikit-learn</li>
+                            <li><strong>Data Tools:</strong> Excel, Jupyter Notebook, MySQL</li>
+                            <li><strong>Cloud & Dev:</strong> AWS, Azure, Git</li>
+                            <li><strong>Other:</strong> Data analysis, visualization, technical research</li>
+                        </ul>
+                    </div>
+                </section><!-- #technical-skills -->
+
+                <section id="experience" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Experience</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>NielsenIQ — Data Analyst (Sep 2022 – Dec 2024)</h3>
+                        <p>Chennai, India</p>
+                        <ul>
+                            <li>Collected and analyzed primary/secondary data (surveys, interviews, online research, data mining, NCP) to uncover patterns and insights.</li>
+                            <li>Used Excel and visualization techniques to interpret data, monitor trends and consumer behavior, and support decision-making.</li>
+                            <li>Tracked industry dynamics to identify opportunities and risks; informed marketing and product strategies.</li>
+                        </ul>
+
+                        <h3>Tata Consultancy Services — Junior Data Analyst (Internship) (Mar 2022 – Aug 2022)</h3>
+                        <p>Bangalore, India</p>
+                        <ul>
+                            <li>Built Python automation to ingest data from upstream sources, flatten it, and move it into HDFS locations.</li>
+                        </ul>
+
+                        <h3>Team Member (Part-Time) — Canada (2024)</h3>
+                        <ul>
+                            <li>Subway (Dec 2024 – Ongoing), Mr SUB (Jun 2024 – Dec 2024), Pizza Ville (Apr 2024 – Oct 2024)</li>
+                        </ul>
+                    </div>
+                </section><!-- #experience -->
+
+                <section id="education" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Education</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Durham College (Jan 2025 – Present)</h3>
+                        <p>Post-Graduate Certificate in Artificial Intelligence Analysis, Design & Implementation</p>
+
+                        <h3>Durham College (May 2024 – Dec 2024)</h3>
+                        <p>Post-Graduate Certificate in Data Analytics for Business Decision Making</p>
+
+                        <h3>St. Joseph’s University, Bengaluru (Jun 2016 – Apr 2020)</h3>
+                        <p>Master’s in Big Data Analytics</p>
+                    </div>
+                </section><!-- #education -->
+
+                <section id="certifications" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Certifications</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li>Data Visualization — Kaggle (May 2021)</li>
+                            <li>Advanced SQL — Kaggle (Apr 2021)</li>
+                            <li>Data Cleaning — Kaggle (Mar 2021)</li>
+                            <li>Intro to SQL — Kaggle (Mar 2021)</li>
+                            <li>Pandas — Kaggle (Mar 2021)</li>
+                            <li>Statistics 101 — Cognitive Class (Sep 2020)</li>
+                            <li>Introduction to Data Analysis Using Excel — Coursera (Aug 2020)</li>
+                            <li>Introduction to Data Science — Cognitive Class (Aug 2020)</li>
+                            <li>Python 101 for Data Science — Cognitive Class (Aug 2020)</li>
+                            <li>R 101 — Cognitive Class (Aug 2020)</li>
+                        </ul>
+                    </div>
+                </section><!-- #certifications -->
+
+                <section id="awards" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Awards</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Employee of the Month — NielsenIQ (Sep 2024)</h3>
+                        <p>Recognized for outstanding performance and contributions in data analytics projects.</p>
+                    </div>
+                </section><!-- #awards -->
+
+            </div>
+        </div> <!-- /row post  -->
+
+    </div>    <!-- /container -->
+
+</main>
+
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p><a href="mailto:mariyabiju7@gmail.com">mariyabiju7@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/mariya-biju" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://github.com/yourname" target="_blank"><i class="fa fa-github"></i></a>
+                        <a href="https://twitter.com/yourname" target="_blank"><i class="fa fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/yourname" target="_blank"><i class="fa fa-facebook"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 widget">
+                <div class="widget-body">
+                    <p class="text-right">&copy; 2025 Mariya Biju. All rights reserved.</p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<!-- JavaScript libs are placed at the end of the document so the pages load faster -->
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
